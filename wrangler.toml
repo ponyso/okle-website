@@ -1,0 +1,6 @@
+# okla.me — OKLE 官网（静态 public/）· 镜像 OKAI 的 Cloudflare Pages 流程
+# 部署：cd okle-website && wrangler pages deploy public --project-name=okle --branch=main
+#   ⚠ 部署/上传必须绕代理（env -u *_PROXY），否则 fetch failed（OKAI 实证）
+name = "okle"
+compatibility_date = "2026-06-01"
+pages_build_output_dir = "public"

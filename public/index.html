@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKLE · AI 什么都懂,唯独不懂你 — 懂你的数字分身</title>
+    <meta name="description" content="AI 什么都懂,唯独不懂你。OKLE 是装在你电脑上、懂你的 AI 数字分身 —— 工作和生活里重复的活,它替你干,你只管验收。注册即用,不配 API Key,主流模型一键切换。">
+    <meta name="theme-color" content="#d97757">
+    <!-- 社交分享卡(微信/朋友圈/X)· 线上绝对地址,微信抓得到 -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://okla.me/">
+    <meta property="og:site_name" content="OKLE">
+    <meta property="og:title" content="OKLE · AI 什么都懂,唯独不懂你 — 懂你的数字分身">
+    <meta property="og:description" content="把 AI 引进你的空间(工作 / 生活 / 关系 / 成长),做一个懂你的数字分身。注册即用,不配 API Key。AI 进你的空间,万事 OK。">
+    <meta property="og:image" content="https://okla.me/assets/okle-icon.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OKLE · 懂你的数字分身">
+    <meta name="twitter:description" content="AI 什么都懂,唯独不懂你。OKLE 把 AI 引进你的空间,做一个懂你的数字分身。">
+    <meta name="twitter:image" content="https://okla.me/assets/okle-icon.png">
+    <link rel="canonical" href="https://okla.me/">
+    <link rel="stylesheet" href="style-v2.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/okle-icon.png">
+</head>
+<body>
+    <!-- ============ Navigation ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-brand">
+                <img src="assets/okle-icon.png" alt="OKLE" class="nav-logo">
+                <span class="nav-title">OKLE</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#space" class="nav-link">怎么懂你</a>
+                <a href="#work" class="nav-link">能做什么</a>
+                <a href="#who" class="nav-link">适合谁</a>
+                <a href="#faq" class="nav-link">常见问题</a>
+            </div>
+            <div class="download-dropdown nav-dl">
+                <a href="#" class="nav-cta dl-trigger" role="button" aria-expanded="false">免费下载</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-slogan">AI 什么都懂,<span class="hero-accent">唯独不懂你</span></h1>
+            <p class="hero-sub">OKLE 记得你的口吻、你的习惯、你在意的人和事。<br>工作和生活里重复的活,它替你办 —— 不是工具,是另一个你。</p>
+
+            <div class="hero-buttons">
+                <div class="download-dropdown" id="downloadDropdown">
+                    <button class="btn btn-primary dl-trigger" id="dlChevron" aria-expanded="false">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span id="dlPrimaryLabel">免费下载 OKLE</span>
+                        <svg class="dl-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="dl-menu" id="dlMenu" hidden>
+                        <a href="#" id="dlMacSilicon" class="dl-menu-item">
+                            <svg class="dl-menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                            <div class="dl-menu-info">
+                                <span class="dl-menu-name">macOS Apple Silicon</span>
+                                <span class="dl-menu-sub">dmg · macOS 12+ · M 系列芯片</span>
+                            </div>
+                        </a>
+                        <a href="#" id="dlMacIntel" class="dl-menu-item">
+                            <svg class="dl-menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                            <div class="dl-menu-info">
+                                <span class="dl-menu-name">macOS Intel</span>
+                                <span class="dl-menu-sub">dmg · macOS 12+ · Intel 芯片</span>
+                            </div>
+                        </a>
+                        <a href="#" id="dlWindows" class="dl-menu-item">
+                            <svg class="dl-menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
+                            <div class="dl-menu-info">
+                                <span class="dl-menu-name">Windows</span>
+                                <span class="dl-menu-sub">exe · Windows 10/11 · x64</span>
+                            </div>
+                        </a>
+                        <div class="dl-menu-footer">
+                            <span id="dlVersion">v0.2.1 · 4GB RAM 起 · Mac 约 25 MB · Win 约 44 MB</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#work" class="btn btn-secondary">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    看 Ta 能干什么
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AI 进你的空间 · 4 空间 ============ -->
+    <section class="space" id="space">
+        <div class="container">
+            <h2>不用你跑去 AI 那边 —— 是 <span class="hero-accent">AI 进你的空间</span></h2>
+            <p class="section-desc">它全息地懂你这个人,因为「你」,就是它的上下文。</p>
+            <div class="space-grid">
+                <div class="space-card">
+                    <span class="space-ico">💼</span>
+                    <h3>工作空间</h3>
+                    <p>你怎么干活、你的项目、你的同事和客户 —— Ta 都懂。</p>
+                </div>
+                <div class="space-card">
+                    <span class="space-ico">🏠</span>
+                    <h3>生活空间</h3>
+                    <p>你的日常、你的习惯、你的节奏 —— Ta 都记得。</p>
+                </div>
+                <div class="space-card">
+                    <span class="space-ico">🤝</span>
+                    <h3>关系空间</h3>
+                    <p>你在意的人、你的来往和分寸 —— Ta 都清楚。</p>
+                </div>
+                <div class="space-card">
+                    <span class="space-ico">🌱</span>
+                    <h3>成长空间</h3>
+                    <p>你的目标、你想成为的样子 —— Ta 一直陪着。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 世界为你所用 ============ -->
+    <section class="world">
+        <div class="container">
+            <h2>它懂世界的一切,现在 —— <span class="hero-accent">也懂你</span></h2>
+            <p class="world-body">人类有文字以来的知识、各行各业的顶尖高手,都在 AI 里。<br>它懂你之后,任何问题都能调来,翻成你听得懂的话,把核心讲给你。</p>
+            <div class="world-grid">
+                <div class="world-card"><span class="world-ico">🛒</span><h3>想做电商</h3><p>像把顶级操盘手请到面前,边问边学。</p></div>
+                <div class="world-card"><span class="world-ico">🚀</span><h3>想懂硬核原理</h3><p>像让工程师把第一性原理拆开,讲到你点头。</p></div>
+                <div class="world-card"><span class="world-ico">🧪</span><h3>啃不动的专业</h3><p>化学、材料、医学…像专家只讲你要的那点。</p></div>
+                <div class="world-card"><span class="world-ico">📄</span><h3>看不懂的文件</h3><p>合同、论文、报告 —— 翻成大白话,直说核心。</p></div>
+            </div>
+            <p class="world-punch">你只要好奇 —— 世界的知识和高手,<span class="hero-accent">都为你所用</span>。</p>
+        </div>
+    </section>
+
+    <!-- ============ 工作场景 ============ -->
+    <section class="flow" id="work">
+        <div class="container">
+            <div class="flow-head">
+                <span class="flow-label">工作上</span>
+                <h2>上班这些活,丢给 Ta</h2>
+                <p class="section-desc">用你的话说一句,Ta 去办,你验收结果。</p>
+            </div>
+            <div class="result-grid">
+                <div class="result-card">
+                    <h3>周报 / 日报</h3>
+                    <p>把这周聊的、写的、做的丢进去,Ta 整成一份能交的报告。</p>
+                    <div class="result-meta"><span class="before">以前 一下午</span><span class="arrow">→</span><span class="after">现在 几分钟</span></div>
+                </div>
+                <div class="result-card">
+                    <h3>资料整理归档</h3>
+                    <p>一堆 PDF / Excel / 录音 / 网页拖进来,Ta 自动分类、归档、出洞察。</p>
+                    <div class="result-meta"><span class="before">以前 手动归类</span><span class="arrow">→</span><span class="after">现在 拖进去就行</span></div>
+                </div>
+                <div class="result-card">
+                    <h3>数据 → 报告</h3>
+                    <p>甩个 Excel / CSV 进去,Ta 清洗、统计、出图表 + 分析报告。</p>
+                    <div class="result-meta"><span class="before">以前 折腾半天</span><span class="arrow">→</span><span class="after">现在 一句话出图</span></div>
+                </div>
+                <div class="result-card">
+                    <h3>爬数据 · 看竞品</h3>
+                    <p>抖音 / 小红书 / 公众号 / 竞品官网,Ta 自己翻、自己抓,整理成表给你。</p>
+                    <div class="result-meta"><span class="before">以前 一个个翻</span><span class="arrow">→</span><span class="after">现在 自动抓回</span></div>
+                </div>
+                <div class="result-card">
+                    <h3>会议录音 → 纪要</h3>
+                    <p>录音丢进去,Ta 转文字、提要点、列待办,会一开完纪要就好。</p>
+                    <div class="result-meta"><span class="before">以前 边开边记</span><span class="arrow">→</span><span class="after">现在 录音一拖</span></div>
+                </div>
+                <div class="result-card">
+                    <h3>文档 · PPT · 方案</h3>
+                    <p>你说思路,Ta 给 70% 草稿。调研、起草、排版一条龙,你改改就发。</p>
+                    <div class="result-meta"><span class="before">以前 从零憋</span><span class="arrow">→</span><span class="after">现在 改草稿</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 生活场景 ============ -->
+    <section class="flow flow-life" id="life">
+        <div class="container">
+            <div class="flow-head">
+                <span class="flow-label flow-label-life">生活上</span>
+                <h2>下班以后,Ta 还在</h2>
+                <p class="section-desc">别的 AI 是工具,Ta 是懂你的分身 — 工作和生活一起管。</p>
+            </div>
+            <div class="result-grid">
+                <div class="result-card life">
+                    <h3>早上对个频</h3>
+                    <p>今天有什么事、什么状态、想专注啥,一句「早上好」,Ta 帮你理清。</p>
+                </div>
+                <div class="result-card life">
+                    <h3>帮我回消息</h3>
+                    <p>这条微信怎么回?Ta 按你的口吻起草,你看一眼就发。</p>
+                </div>
+                <div class="result-card life">
+                    <h3>状态不好时</h3>
+                    <p>不想解决问题,只想说说。Ta 听着,不评判、不催你。</p>
+                </div>
+                <div class="result-card life">
+                    <h3>对账这一周</h3>
+                    <p>这周还有什么没做、哪些快过期了,Ta 帮你盯着,到点提醒。</p>
+                </div>
+                <div class="result-card life">
+                    <h3>记你的节奏</h3>
+                    <p>你的习惯、你在意的人、你的目标,Ta 记着 — 越用越懂你。</p>
+                </div>
+                <div class="result-card life">
+                    <h3>陪你复盘成长</h3>
+                    <p>这周看到了什么、有什么觉察、下周专注啥,Ta 陪你回顾。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 为谁而生 ============ -->
+    <section class="who" id="who">
+        <div class="container">
+            <h2>为谁而生</h2>
+            <p class="section-desc">不看你做什么,看你想成为什么样的人 —— 对上了,Ta 就是为你做的</p>
+            <div class="who-grid">
+                <div class="who-card">
+                    <div class="who-emoji">🧑‍💼</div>
+                    <h3>职场办公人</h3>
+                    <p>日报周报、数据整理、回不完的消息、开不完的会 —— 重复的交给 Ta,准点下班,精力留给真正要紧的事。</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-emoji">🎨</div>
+                    <h3>自由职业者</h3>
+                    <p>接单、写方案、做内容、对客户,一个人当一支队伍使。让 Ta 帮你调研、起草、出活,一个人也交付得体面。</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-emoji">🌱</div>
+                    <h3>不甘平庸的人</h3>
+                    <p>工作之外,还想做点自己的事 —— 副业、写作、经营自己,却被琐碎一点点吞掉时间。杂事交给 Ta,腾出整块时间,投到真正让你长本事的地方。</p>
+                </div>
+                <div class="who-card">
+                    <div class="who-emoji">🧘</div>
+                    <h3>向内生长的人</h3>
+                    <p>想静下心读书、内观、向内看,却总被杂事拽走。琐碎交给 Ta 打理,把心和时间,留给真正重要的成长。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 不一样 ============ -->
+    <section class="diff">
+        <div class="container">
+            <h2>跟别的 AI 不一样在哪</h2>
+            <div class="diff-grid">
+                <div class="diff-card highlight">
+                    <h3>注册就能用</h3>
+                    <p>不用你去申请 key、填地址、配模型。下载 → 注册 → 选模型 → 开聊,1 分钟。</p>
+                </div>
+                <div class="diff-card highlight">
+                    <h3>工作 + 生活一起管</h3>
+                    <p>别的 AI 只帮你干活,Ta 还陪你过日子 — 这才叫数字分身。</p>
+                </div>
+                <div class="diff-card highlight">
+                    <h3>越用越像你</h3>
+                    <p>记住你的口吻和习惯,起草的消息、写的文档,都是你的味道。</p>
+                </div>
+                <div class="diff-card">
+                    <h3>0 学习成本</h3>
+                    <p>不用学怎么写指令、怎么配工具,像发微信一样,说人话就行。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ 开始 + 价格 ============ -->
+    <section class="start" id="start">
+        <div class="container">
+            <h2>三步开始 · 像装个普通 App</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>下载安装</h3>
+                    <p>选 macOS / Windows 安装包,双击装上</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>注册账号</h3>
+                    <p>1 分钟搞定,不用配任何 Key,装上就能用</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>说句话开干</h3>
+                    <p>选模型,用你的话告诉 Ta 你要什么</p>
+                </div>
+            </div>
+
+            <div class="price-band">
+                <div class="price-headline">
+                    <h3>像用微信一样简单</h3>
+                    <p class="price-big">下载 · 注册 · 说句话 — 就开始干活</p>
+                    <p class="price-sub">不用配 Key · 不用学技术 · 不用搭环境 · 开箱即用</p>
+                </div>
+                <div class="download-dropdown">
+                    <a href="#" class="btn btn-primary btn-lg dl-trigger" role="button" aria-expanded="false">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        免费下载 OKLE
+                        <svg class="dl-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>常见问题</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>真的不用配 API Key 吗?</summary>
+                    <p>对。下载注册后选模型就能聊,OKLE 帮你把模型接好了,你不用去申请、填地址、配参数。这也是 OKLE 跟很多本地 AI 工具最大的区别 — 别人要你自己配 key,OKLE 注册即用。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>怎么收费?</summary>
+                    <p>按用量计费,用多少算多少,不订阅、不绑定。先免费试用,觉得好用再充。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>支持哪些文件格式?</summary>
+                    <p>PDF、Excel、PPT、Word、Markdown、TXT 等常见文档,以及 MP3、MP4、WAV 等音视频。拖进去 Ta 就能读、能处理。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>能换不同的 AI 模型吗?</summary>
+                    <p>能。DeepSeek / Claude / GPT / 通义 / 智谱等主流模型一键切换。写代码用一个、写文案用另一个,按任务挑。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>我的数据安全吗?</summary>
+                    <p>你的对话和文件主要在本地处理,记忆、设置都存在你自己电脑上。模型调用走 OKLE 的安全中转,我们不会把你的隐私数据存到服务端。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>需要懂技术才能用吗?</summary>
+                    <p>完全不用。Ta 就是用来给不懂技术的人用的。你用大白话说要什么,Ta 自己想办法办。重要操作会先问你。</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Mac 打开提示"已损坏"怎么办?</summary>
+                    <p>这是没买苹果签名证书的正常提示,不是软件问题。右键 App → 打开 → 确认即可;或在 系统设置 → 隐私与安全性 里点"仍要打开"。</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Final CTA ============ -->
+    <section class="final-cta">
+        <div class="container">
+            <img src="assets/okle-mark.png" alt="OKLE" class="final-mark">
+            <span class="final-label">这,就是 OKLE</span>
+            <h2>一个<span class="hero-accent">懂你</span>的 AI 数字分身</h2>
+            <p class="final-summary">它懂世界的一切,也懂你 —— 把世界的知识和高手,翻成你听得懂的话;<br>工作、生活里重复的活,它替你干,你只管验收。</p>
+            <div class="cta-couplet">
+                <p>分身替你工作 · <span class="hero-accent">决策留给你</span></p>
+                <p>分身替你忙活 · <span class="hero-accent">生活留给你</span></p>
+            </div>
+            <p class="final-slogan">AI 进你的空间 · <span class="hero-accent">万事 OK</span></p>
+            <div class="download-dropdown dl-up-wrap">
+                <a href="#" class="btn btn-primary btn-lg dl-trigger" role="button" aria-expanded="false">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    免费下载 OKLE
+                    <svg class="dl-chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Footer ============ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-row">
+                <div class="footer-brand">
+                    <img src="assets/okle-mark.png" alt="OKLE" class="footer-logo">
+                    <span>OKLE</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#work">能做什么</a>
+                    <a href="#faq">常见问题</a>
+                    <a href="privacy.html">隐私政策</a>
+                    <a href="terms.html">服务条款</a>
+                </div>
+                <div class="footer-qr">
+                    <span class="footer-qr-label">联系我们<br><a href="mailto:support@okla.me" style="color:inherit">support@okla.me</a></span>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 OKLE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 下载链路 = Pony 自管 GitHub releases（ponyso/okle-releases）。
+        // 占位：发布仓建好 + 首发后，可把三个平台改成 .../releases/latest/download/<资产名> 直链；
+        // 现在统一指向 releases 页（用户自行选 mac/win 资产），发布前 404 属正常。
+        (function () {
+            const REL = 'https://github.com/ponyso/okle-releases/releases/latest';
+            const URLS = {
+                macSilicon: REL,
+                macIntel:   REL,
+                windows:    REL,
+            };
+            const VERSION_LABEL = '4GB RAM 起 · macOS 12+ / Windows 10+'; // TODO: 首发后填版本号/体积
+
+            const MAC_SVG = '<svg class="dl-menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>';
+            const WIN_SVG = '<svg class="dl-menu-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>';
+
+            function buildMenuHTML() {
+                return '<div class="dl-menu" hidden>' +
+                    '<a href="' + URLS.macSilicon + '" class="dl-menu-item">' + MAC_SVG +
+                        '<div class="dl-menu-info"><span class="dl-menu-name">macOS Apple Silicon</span><span class="dl-menu-sub">dmg · macOS 12+ · M 系列芯片</span></div></a>' +
+                    '<a href="' + URLS.macIntel + '" class="dl-menu-item">' + MAC_SVG +
+                        '<div class="dl-menu-info"><span class="dl-menu-name">macOS Intel</span><span class="dl-menu-sub">dmg · macOS 12+ · Intel 芯片</span></div></a>' +
+                    '<a href="' + URLS.windows + '" class="dl-menu-item">' + WIN_SVG +
+                        '<div class="dl-menu-info"><span class="dl-menu-name">Windows</span><span class="dl-menu-sub">exe · Windows 10/11 · x64</span></div></a>' +
+                    '<div class="dl-menu-footer">' + VERSION_LABEL + '</div>' +
+                '</div>';
+            }
+
+            // Hero 区已有 menu DOM, 同步 URLs / version
+            var heroMacSi = document.getElementById('dlMacSilicon');
+            var heroMacIn = document.getElementById('dlMacIntel');
+            var heroWin   = document.getElementById('dlWindows');
+            var heroVer   = document.getElementById('dlVersion');
+            if (heroMacSi) heroMacSi.href = URLS.macSilicon;
+            if (heroMacIn) heroMacIn.href = URLS.macIntel;
+            if (heroWin)   heroWin.href   = URLS.windows;
+            if (heroVer)   heroVer.textContent = VERSION_LABEL;
+
+            // 其它 dropdown 没 menu → 注入
+            document.querySelectorAll('.download-dropdown').forEach(function (root) {
+                if (!root.querySelector('.dl-menu')) {
+                    root.insertAdjacentHTML('beforeend', buildMenuHTML());
+                }
+            });
+
+            function closeAll() {
+                document.querySelectorAll('.dl-menu').forEach(function (m) { m.hidden = true; });
+                document.querySelectorAll('.dl-trigger').forEach(function (t) {
+                    t.setAttribute('aria-expanded', 'false');
+                    t.classList.remove('open');
+                });
+            }
+
+            document.querySelectorAll('.download-dropdown').forEach(function (root) {
+                var trigger = root.querySelector('.dl-trigger');
+                var menu = root.querySelector('.dl-menu');
+                if (!trigger || !menu) return;
+                trigger.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    e.preventDefault();
+                    var wasHidden = menu.hidden;
+                    closeAll();
+                    if (wasHidden) {
+                        menu.hidden = false;
+                        trigger.setAttribute('aria-expanded', 'true');
+                        trigger.classList.add('open');
+                    }
+                });
+                menu.addEventListener('click', function (e) { e.stopPropagation(); });
+            });
+
+            document.addEventListener('click', closeAll);
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
+        })();
+
+        // Navbar scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 60) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        // Mobile nav
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+            navToggle.classList.toggle('open');
+        });
+        navLinks.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('open');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const offset = navbar.offsetHeight + 16;
+                    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top, behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
